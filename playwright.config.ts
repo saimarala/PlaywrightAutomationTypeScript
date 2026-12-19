@@ -76,9 +76,36 @@ export default defineConfig({
 
   /* Configure projects for major browsers */
   projects: [
+
+        // 1. Setup project
+    {
+      name: 'setup',
+      testMatch: /.*\.setup\.ts/,
+    },
+       {
+      name: 'admin-tests',
+      testDir: './tests/admin', // Only runs tests in the admin folder
+      use: {
+        
+        ...devices['Desktop Chrome'],
+        storageState: '.auth/admin.json',
+      },
+      dependencies: ['setup'],
+    },
+    {
+      name: 'customer-tests',
+      testDir: './tests/customer', // Only runs tests in the customer folder
+      use: {
+        ...devices['Desktop Chrome'],
+        storageState: '.auth/customer.json',
+      },
+      dependencies: ['setup'],
+    },
+    //************************* */
     {
       name: 'chromium',
       use: { ...devices['Desktop Chrome'] },
+    //  channel:chrome,
      // fullyParallel: true
     }/*,
 
