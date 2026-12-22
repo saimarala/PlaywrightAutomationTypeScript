@@ -20,6 +20,7 @@ test("Text input actions",async({page})=>{
 
      await page.waitForTimeout(2000);
     
+     
 })
 
 //radio  buttons

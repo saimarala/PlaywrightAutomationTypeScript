@@ -50,6 +50,7 @@ test('Download Pdf file and verify it exists', async ({ page}) => {
   await download.saveAs(downloadPath);
 
   // Check if file exists using Node's fs module
+
   const fileExists = fs.existsSync(downloadPath); //checks if the file exists.
   expect(fileExists).toBeTruthy();
 

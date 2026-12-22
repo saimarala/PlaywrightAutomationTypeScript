@@ -53,7 +53,8 @@ function getDebitRowsFromExcel(filePath: string): string[][] {
     const data = jsonData.slice(1);
 
     // Filter only Debit rows (assuming Debit column index = 2)
-    const debitRows = data.filter(row => {
+    const debitRows = data.filter(  
+        row => {
         const debit = String(row[2] || '').trim();
         return debit !== '' && debit !== '0';
     });

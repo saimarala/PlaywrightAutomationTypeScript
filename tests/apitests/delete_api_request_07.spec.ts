@@ -65,7 +65,7 @@ test('Delete booking(end-to-end', async ({ request }) => {
         });
 
     expect(deleteresponse.statusText()).toBe("Created");
-    expect(deleteresponse.status()).toBe(201)
+    expect(deleteresponse.status).toBe(201)
 
     console.log("Booking are deleted successfully.....")
 

@@ -15,7 +15,7 @@ test('keyboard actions', async({page})=>{
 
 await page.goto("https://testautomationpractice.blogspot.com/");
 
-const input1=page.locator('#input1');
+const input1=page.locator('#input1').and(page.locator(""));
 
 //1) fous on input1
 await input1.focus(); //await input1.click();

@@ -130,7 +130,7 @@ test('Basic Auth → Get Token → Use Bearer Token', async () => {
   console.log('Auth Response:', authBody);
 
   // 🔹 Extract token
-  const token = authBody.token;
+  const token = authBody.token; // Adjust based on actual response structure
 
   expect(token).toBeTruthy();
 

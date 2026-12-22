@@ -82,6 +82,7 @@ table tbody tr:first-child
 table tbody tr:last-child
 
 table tbody tr:first-of-type
+
 table tbody tr:last-of-type
 
 table tbody tr:nth-child(1)

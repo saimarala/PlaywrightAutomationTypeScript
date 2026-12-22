@@ -9,7 +9,7 @@ test('test1',async ({page})=>{
 
     //approach 1
     //expect(await page.screenshot()).toMatchSnapshot("homepage.png");
-
+  
     //appraoch 2
     await expect(page).toHaveScreenshot();
 
